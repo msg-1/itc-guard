@@ -68,7 +68,7 @@ cd server && npm test     # 74 tests: engine, security, billing, product API (ne
 cd client && npm test     # 20 UI tests
 ```
 
-- **Engine (36 tests):** GSTIN checksums, Indian number and date formats, invoice-number matching, the GSTR-2B and register parsers, every reconciliation scenario and its rupee amounts, deadlines, IMS advice, a random-data invariant test, determinism, and 10,000 invoices on each side in under 5 s.
+- **Engine (36 tests):** GSTIN checksums, Indian number and date formats, invoice-number matching, the GSTR-2B and register parsers, every reconciliation scenario and its rupee amounts, deadlines, IMS advice, a random-data invariant test, determinism, and a 10,000-invoice run on each side.
 - **Product API (13 tests):** access isolation between firms, every upload failure mode, the plan limit, filters, search, pagination, review carry-over, supplier messages, the Excel export and cascade delete.
 - **Platform (25 tests):** authentication, session rotation and theft detection, payments and webhooks, the admin panel.
 - **End to end:** the full workflow was also run in real Chrome against the real API and database, including real file uploads and the Excel download. That run produced `docs/demo.mp4`.
