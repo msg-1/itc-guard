@@ -1,0 +1,43 @@
+{
+ "data": {
+  "gstin": "36AAJCS4321K1Z7",
+  "rtnprd": "112026",
+  "version": "1.0",
+  "gendt": "14-12-2026",
+  "docdata": {
+   "b2b": [
+    {
+     "ctin": "24AABCS8888H1ZV",
+     "trdnm": "Surat Fabrics",
+     "supfildt": "11-11-2026",
+     "supprd": "112026",
+     "inv": [
+      {
+       "inum": "SF-3350",
+       "typ": "R",
+       "dt": "29-10-2026",
+       "val": 23100,
+       "pos": "36",
+       "rev": "N",
+       "itcavl": "Y",
+       "rsn": "",
+       "diffprcnt": 1,
+       "items": [
+        {
+         "num": 1,
+         "rt": 18,
+         "txval": 22000,
+         "igst": 1100,
+         "cgst": 0,
+         "sgst": 0,
+         "cess": 0
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "cdnr": []
+  }
+ }
+}

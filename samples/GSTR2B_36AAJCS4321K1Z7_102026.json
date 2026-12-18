@@ -1,0 +1,436 @@
+{
+ "data": {
+  "gstin": "36AAJCS4321K1Z7",
+  "rtnprd": "102026",
+  "version": "1.0",
+  "gendt": "14-11-2026",
+  "docdata": {
+   "b2b": [
+    {
+     "ctin": "36AABCL1111A1ZH",
+     "trdnm": "Laxmi Yarns",
+     "supfildt": "11-10-2026",
+     "supprd": "102026",
+     "inv": [
+      {
+       "inum": "LY/1001",
+       "typ": "R",
+       "dt": "03-10-2026",
+       "val": 118000,
+       "pos": "36",
+       "rev": "N",
+       "itcavl": "Y",
+       "rsn": "",
+       "diffprcnt": 1,
+       "items": [
+        {
+         "num": 1,
+         "rt": 18,
+         "txval": 100000,
+         "igst": 0,
+         "cgst": 9000,
+         "sgst": 9000,
+         "cess": 0
+        }
+       ]
+      },
+      {
+       "inum": "LY/1002",
+       "typ": "R",
+       "dt": "09-10-2026",
+       "val": 53395.6,
+       "pos": "36",
+       "rev": "N",
+       "itcavl": "Y",
+       "rsn": "",
+       "diffprcnt": 1,
+       "items": [
+        {
+         "num": 1,
+         "rt": 18,
+         "txval": 45250.5,
+         "igst": 0,
+         "cgst": 4072.55,
+         "sgst": 4072.55,
+         "cess": 0
+        }
+       ]
+      },
+      {
+       "inum": "LY/1003",
+       "typ": "R",
+       "dt": "20-10-2026",
+       "val": 35400,
+       "pos": "36",
+       "rev": "N",
+       "itcavl": "Y",
+       "rsn": "",
+       "diffprcnt": 1,
+       "items": [
+        {
+         "num": 1,
+         "rt": 18,
+         "txval": 30000,
+         "igst": 0,
+         "cgst": 2700,
+         "sgst": 2700,
+         "cess": 0
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "ctin": "36AABCH7777G1Z9",
+     "trdnm": "Hyderabad Electricals",
+     "supfildt": "11-10-2026",
+     "supprd": "102026",
+     "inv": [
+      {
+       "inum": "HE-2210",
+       "typ": "R",
+       "dt": "12-10-2026",
+       "val": 21240,
+       "pos": "36",
+       "rev": "N",
+       "itcavl": "Y",
+       "rsn": "",
+       "diffprcnt": 1,
+       "items": [
+        {
+         "num": 1,
+         "rt": 18,
+         "txval": 18000,
+         "igst": 0,
+         "cgst": 1620,
+         "sgst": 1620,
+         "cess": 0
+        }
+       ]
+      },
+      {
+       "inum": "HE-1880",
+       "typ": "R",
+       "dt": "01-06-2026",
+       "val": 47200,
+       "pos": "36",
+       "rev": "N",
+       "itcavl": "Y",
+       "rsn": "",
+       "diffprcnt": 1,
+       "items": [
+        {
+         "num": 1,
+         "rt": 18,
+         "txval": 40000,
+         "igst": 0,
+         "cgst": 3600,
+         "sgst": 3600,
+         "cess": 0
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "ctin": "27AABCM2222B1Z7",
+     "trdnm": "Mumbai Dyes & Chemicals",
+     "supfildt": "11-10-2026",
+     "supprd": "102026",
+     "inv": [
+      {
+       "inum": "MD/2026/551",
+       "typ": "R",
+       "dt": "05-10-2026",
+       "val": 295000,
+       "pos": "36",
+       "rev": "N",
+       "itcavl": "Y",
+       "rsn": "",
+       "diffprcnt": 1,
+       "items": [
+        {
+         "num": 1,
+         "rt": 18,
+         "txval": 250000,
+         "igst": 45000,
+         "cgst": 0,
+         "sgst": 0,
+         "cess": 0
+        }
+       ]
+      },
+      {
+       "inum": "INV/26-27/0042",
+       "typ": "R",
+       "dt": "14-10-2026",
+       "val": 94400,
+       "pos": "36",
+       "rev": "N",
+       "itcavl": "Y",
+       "rsn": "",
+       "diffprcnt": 1,
+       "txval": 80000,
+       "igst": 14400,
+       "cgst": 0,
+       "sgst": 0,
+       "cess": 0
+      }
+     ]
+    },
+    {
+     "ctin": "29AABCB4444D1ZY",
+     "trdnm": "Bengaluru Machine Tools",
+     "supfildt": "11-10-2026",
+     "supprd": "102026",
+     "inv": [
+      {
+       "inum": "BMT-77",
+       "typ": "R",
+       "dt": "17-10-2026",
+       "val": 153600,
+       "pos": "36",
+       "rev": "N",
+       "itcavl": "Y",
+       "rsn": "",
+       "diffprcnt": 1,
+       "txval": 120000,
+       "igst": 33600,
+       "cgst": 0,
+       "sgst": 0,
+       "cess": 0
+      },
+      {
+       "inum": "BMT-80",
+       "typ": "R",
+       "dt": "22-10-2026",
+       "val": 18880,
+       "pos": "29",
+       "rev": "N",
+       "itcavl": "N",
+       "rsn": "P",
+       "diffprcnt": 1,
+       "txval": 16000,
+       "igst": 2880,
+       "cgst": 0,
+       "sgst": 0,
+       "cess": 0
+      }
+     ]
+    },
+    {
+     "ctin": "33AABCC5555E1Z0",
+     "trdnm": "Chennai Cotton Mills",
+     "supfildt": "11-10-2026",
+     "supprd": "102026",
+     "inv": [
+      {
+       "inum": "CCM/889",
+       "typ": "R",
+       "dt": "08-10-2026",
+       "val": 472500,
+       "pos": "36",
+       "rev": "N",
+       "itcavl": "Y",
+       "rsn": "",
+       "diffprcnt": 1,
+       "items": [
+        {
+         "num": 1,
+         "rt": 18,
+         "txval": 450000,
+         "igst": 22500,
+         "cgst": 0,
+         "sgst": 0,
+         "cess": 0
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "ctin": "24AABCS8888H1ZV",
+     "trdnm": "Surat Fabrics",
+     "supfildt": "11-10-2026",
+     "supprd": "102026",
+     "inv": [
+      {
+       "inum": "SF-3307",
+       "typ": "R",
+       "dt": "10-10-2026",
+       "val": 63000,
+       "pos": "36",
+       "rev": "N",
+       "itcavl": "Y",
+       "rsn": "",
+       "diffprcnt": 1,
+       "items": [
+        {
+         "num": 1,
+         "rt": 18,
+         "txval": 60000,
+         "igst": 3000,
+         "cgst": 0,
+         "sgst": 0,
+         "cess": 0
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "ctin": "27AABCP3333C1ZW",
+     "trdnm": "Pune Packaging Co",
+     "supfildt": "11-10-2026",
+     "supprd": "102026",
+     "inv": [
+      {
+       "inum": "PPC/7718",
+       "typ": "R",
+       "dt": "21-10-2026",
+       "val": 42480,
+       "pos": "36",
+       "rev": "N",
+       "itcavl": "Y",
+       "rsn": "",
+       "diffprcnt": 1,
+       "txval": 36000,
+       "igst": 6480,
+       "cgst": 0,
+       "sgst": 0,
+       "cess": 0
+      },
+      {
+       "inum": "PPC/7700",
+       "typ": "R",
+       "dt": "02-10-2026",
+       "val": 17700,
+       "pos": "36",
+       "rev": "N",
+       "itcavl": "Y",
+       "rsn": "",
+       "diffprcnt": 1,
+       "txval": 15000,
+       "igst": 2700,
+       "cgst": 0,
+       "sgst": 0,
+       "cess": 0
+      }
+     ]
+    },
+    {
+     "ctin": "32AABCK9999J1ZV",
+     "trdnm": "Kochi Spices Traders",
+     "supfildt": "11-10-2026",
+     "supprd": "102026",
+     "inv": [
+      {
+       "inum": "KST/404",
+       "typ": "R",
+       "dt": "11-10-2026",
+       "val": 10290,
+       "pos": "36",
+       "rev": "N",
+       "itcavl": "Y",
+       "rsn": "",
+       "diffprcnt": 1,
+       "items": [
+        {
+         "num": 1,
+         "rt": 18,
+         "txval": 9800,
+         "igst": 490,
+         "cgst": 0,
+         "sgst": 0,
+         "cess": 0
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "ctin": "09AABCA1212K1Z2",
+     "trdnm": "Agra Leather Works",
+     "supfildt": "11-10-2026",
+     "supprd": "102026",
+     "inv": [
+      {
+       "inum": "ALW-219",
+       "typ": "R",
+       "dt": "13-10-2026",
+       "val": 60480,
+       "pos": "36",
+       "rev": "N",
+       "itcavl": "Y",
+       "rsn": "",
+       "diffprcnt": 1,
+       "items": [
+        {
+         "num": 1,
+         "rt": 18,
+         "txval": 54000,
+         "igst": 6480,
+         "cgst": 0,
+         "sgst": 0,
+         "cess": 0
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "cdnr": [
+    {
+     "ctin": "36AABCL1111A1ZH",
+     "trdnm": "Laxmi Yarns",
+     "supfildt": "11-10-2026",
+     "supprd": "102026",
+     "nt": [
+      {
+       "ntnum": "LY-CN-12",
+       "typ": "C",
+       "suptyp": "R",
+       "dt": "24-10-2026",
+       "val": 5900,
+       "pos": "36",
+       "rev": "N",
+       "itcavl": "Y",
+       "rsn": "",
+       "diffprcnt": 1,
+       "txval": 5000,
+       "igst": 0,
+       "cgst": 450,
+       "sgst": 450,
+       "cess": 0
+      }
+     ]
+    },
+    {
+     "ctin": "27AABCM2222B1Z7",
+     "trdnm": "Mumbai Dyes & Chemicals",
+     "supfildt": "11-10-2026",
+     "supprd": "102026",
+     "nt": [
+      {
+       "ntnum": "MD-CN-7",
+       "typ": "C",
+       "suptyp": "R",
+       "dt": "26-10-2026",
+       "val": 14160,
+       "pos": "36",
+       "rev": "N",
+       "itcavl": "Y",
+       "rsn": "",
+       "diffprcnt": 1,
+       "txval": 12000,
+       "igst": 2160,
+       "cgst": 0,
+       "sgst": 0,
+       "cess": 0
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

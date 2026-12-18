@@ -1,0 +1,36 @@
+# Full stack: MongoDB + API + web (nginx). Put HTTPS in front of "web" (Caddy, Cloudflare, or your load balancer).
+#   cp server/.env.example server/.env   # fill in real values
+#   docker compose up -d --build
+services:
+  mongo:
+    image: mongo:7
+    restart: unless-stopped
+    volumes: [mongo-data:/data/db]
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "db.adminCommand('ping').ok"]
+      interval: 10s
+      retries: 5
+    # Not published to the host: only the API can reach it.
+
+  api:
+    build: ./server
+    restart: unless-stopped
+    env_file: ./server/.env
+    environment:
+      MONGO_URI: mongodb://mongo:27017/itcguard
+      TRUST_PROXY: "1"
+    depends_on:
+      mongo: { condition: service_healthy }
+
+  web:
+    build:
+      context: ./client
+      args:
+        VITE_APP_NAME: ITC Guard
+        VITE_PRO_PRICE_PAISE: "499900"
+    restart: unless-stopped
+    ports: ["8080:8080"]
+    depends_on: [api]
+
+volumes:
+  mongo-data:
